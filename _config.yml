@@ -2,6 +2,7 @@
 title: nely online
 url: "https://nelmeko.github.io"
 timezone: America/Los_Angeles
+description: "new logs from nely online"
 permalink: /log/:title/
 defaults:
   - scope:
@@ -9,6 +10,9 @@ defaults:
       type: posts
     values:
       layout: post
+# makes /feed.xml, which Buttondown watches to email subscribers about new logs
+plugins:
+  - jekyll-feed
 kramdown:
   input: GFM
   hard_wrap: true

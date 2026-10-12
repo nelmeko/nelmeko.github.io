@@ -137,7 +137,7 @@ function vHome() {
     : empty(S.loaded.interests || !online ? 'nothing yet.' : 'loading…')));
   if (S.posts.length) f.append(h('section', { class: 'section' },
     h('div', { class: 'label' }, h('span', {}, 'recent writing'), h('button', { class: 'link-btn', onclick: () => go('log') }, 'all →')),
-    postList(S.posts.slice(0, 3))));
+    postList(S.posts.slice(0, 3)), subscribeBox()));
   return f;
 }
 
@@ -226,6 +226,18 @@ function vWorks() {
   return f;
 }
 
+// subscribe box: Buttondown keeps the email list and sends an email whenever a new log shows up in /feed.xml
+const BUTTONDOWN = 'nelypan';
+function subscribeBox() {
+  return h('form', { class: 'subscribe', action: 'https://buttondown.com/api/emails/embed-subscribe/' + BUTTONDOWN, method: 'post', target: '_blank',
+      onsubmit: e => setTimeout(() => { e.target.reset(); toast('check your inbox to confirm ✉'); }, 0) },
+    h('label', { for: 'sub-email' }, 'get an email when i post a new log'),
+    h('div', { class: 'sub-row' },
+      h('input', { id: 'sub-email', type: 'email', name: 'email', required: true, placeholder: 'you@email.com', autocomplete: 'email' }),
+      h('input', { type: 'hidden', name: 'embed', value: '1' }),
+      h('button', { class: 'save', type: 'submit' }, 'subscribe ✉')),
+    h('span', { class: 'sub-note' }, 'no spam, just logs · or follow the ', h('a', { href: 'feed.xml' }, 'rss feed')));
+}
 function postList(list) {
   return h('div', {}, list.map(p => h('button', { class: 'row-btn', onclick: () => go('log', p.id) },
     h('span', { class: 'd' }, fmtDate(p.created)), h('span', { class: 't' }, p.title || 'untitled'))));
@@ -510,10 +522,12 @@ function vLog() {
       h('h1', {}, p.title || 'untitled'),
       isAdmin ? h('p', { style: 'margin:8px 0 0' }, h('button', { class: 'link-btn', onclick: () => editPost(p) }, 'edit')) : null,
       p.html ? htmlBody(p.html) : h('div', { class: 'body' }, richText(p.body))));
+    f.append(subscribeBox());
     return f;
   }
   f.append(h('h2', { class: 'page-title' }, 'log', addBtn('new entry', () => editPost())));
   f.append(S.posts.length ? postList(S.posts) : empty('nothing yet.'));
+  f.append(subscribeBox());
   return f;
 }
 

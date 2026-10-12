@@ -257,3 +257,14 @@ h1,h2,h3{font-weight:500;margin:0;text-wrap:balance}
 .cat{font-size:12px;color:var(--faint)}
 @media (max-width:520px){ .row-btn{grid-template-columns:minmax(0,1fr);gap:2px} }
 @media (prefers-reduced-motion:reduce){ *,*::before,*::after{animation:none!important;transition:none!important} }
+
+/* SUBSCRIBE box under the log (emails handled by Buttondown) */
+.subscribe{margin-top:56px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.section .subscribe{margin-top:28px}
+.subscribe label{font-size:14px;color:var(--dim)}
+.sub-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.sub-row input{flex:1 1 200px;min-width:0;background:transparent;border:0;border-bottom:1px solid var(--line);padding:6px 0;border-radius:0;text-shadow:none}
+.sub-row input:focus{border-color:var(--blue);outline:0}
+.sub-row input::placeholder{color:var(--faint)}
+.sub-note{font-size:12px;color:var(--faint)}
+.sub-note a{color:var(--faint)}

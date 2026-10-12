@@ -38,6 +38,12 @@ First paragraph. Leave an empty line between paragraphs.
 
 ---
 
+## ✉ Subscribers
+
+The "subscribe ✉" box (under your log and "recent writing") signs people up at **buttondown.com/nelypan**. Buttondown watches `nelmeko.github.io/feed.xml` and emails everyone when a new log appears there, so there's nothing extra to do when you post. You can see your subscriber list on Buttondown. People can also follow the feed directly in an RSS reader.
+
+---
+
 ## 🏠 Everything else lives in `_data`
 
 Each file starts with `#` notes explaining its fields.
