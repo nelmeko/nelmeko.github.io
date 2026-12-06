@@ -1,14 +1,15 @@
 # The "currently" list on the home page, top to bottom.
 #   label  the thing · kind  watching / listening / reading / playing / thinking about / making · note  optional
 
-- label: "ambient & glitch music"
-  kind: "listening"
-- label: "building apps"
+- label: "studying for finals"
+  kind: "reading"
+  note: "5 finals ahead, need to end strong"
+- label: "booking hotel"
   kind: "thinking about"
-  note: "2 currently in dev"
-- label: "editing videos"
+  note: "idk where to book for my stay in tokyo!"
+- label: "videos"
   kind: "making"
-  note: "currently working on multiple videos. minecraft, deadlock, and tf2. hopefully done this year"
-- label: "internship hunting"
+  note: "there are so many projects that i need to work on. brain is burned out"
+- label: "back 2 gym"
   kind: "thinking about"
-  note: "pls jp morgan pick me up so i can larp as finance bro and sell courses to people on instagram"
+  note: "slacked off for month, not good :("

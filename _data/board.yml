@@ -5,11 +5,6 @@
 # Tip: open your site, add #board-arrange to the address, drag things around, then press "copy layout"
 #      and paste the result over everything below.
 
-- image: "assets/fa8b488161a129aa997112cc3774ae7c.jpg"
-  x: 16
-  y: 795
-  w: 300
-  rot: -2.4
 - image: "assets/b401db58c3885d573a37746d0dfe55a7.png"
   x: 0
   y: 0
@@ -45,36 +40,6 @@
   y: 1
   w: 300
   rot: 1.7
-- image: "assets/e4dbb314a0174f4ca6ffae4db1f784b1.jpg"
-  x: 11
-  y: 598
-  w: 300
-  rot: -2.8
-- image: "assets/25a91e44076685bb2cc7276cd304d0c9.jpg"
-  x: 623
-  y: 985
-  w: 371
-  rot: 0.9
-- image: "assets/7f3215c3f2aece21a6932b1b101742e8.jpg"
-  x: 0
-  y: 960
-  w: 223
-  rot: 1.5
-- image: "assets/ef3d2e067ac5d667bd2ea1e80c5a71b4.jpg"
-  x: 514
-  y: 435
-  w: 300
-  rot: -0.4
-- image: "assets/b9681c0e93ca4e9d76c7ef5e37ce695a.jpg"
-  x: 786
-  y: 415
-  w: 254
-  rot: 0
-- image: "assets/1433da6a0adf228f3f835807ced14365.jpg"
-  x: 293
-  y: 378
-  w: 300
-  rot: 2.7
 - image: "assets/ae77bff1d7c0b926022caebac3d801ad.png"
   x: 662
   y: 231
@@ -85,28 +50,103 @@
   y: 1243
   w: 300
   rot: 1.4
-- image: "assets/d2200d56f363d2c08894f221485845cb.jpg"
-  x: 792
-  y: 1213
-  w: 180
-  rot: -4
-- image: "assets/57832da458b51973ab86a3062bfa98a0.jpg"
-  x: 392
-  y: 1238
+- image: "assets/309b3ea444e68da21ee78fe57264c0b3.jpg"
+  x: 4
+  y: 582
   w: 300
-  rot: 1.3
+  rot: -2.6
+- image: "assets/fa8b488161a129aa997112cc3774ae7c.jpg"
+  x: 0
+  y: 885
+  w: 300
+  rot: -2.4
 - image: "assets/adf3f0b9d8612340cb081bb192c012b1.jpg"
-  x: 677
-  y: 814
+  x: 7
+  y: 1068
   w: 300
   rot: 2.5
+- image: "assets/e4dbb314a0174f4ca6ffae4db1f784b1.jpg"
+  x: 679
+  y: 445
+  w: 300
+  rot: -2.8
+- image: "assets/dd170ace7588bddcf98284af20b107d6.jpg"
+  x: 338
+  y: 643
+  w: 351
+  rot: 2
+- image: "assets/786ca050dd7d1359ba425d4999acfc0e.gif"
+  x: 299
+  y: 372
+  w: 375
+  rot: 0
+- image: "assets/ef3d2e067ac5d667bd2ea1e80c5a71b4.jpg"
+  x: 0
+  y: 1481
+  w: 300
+  rot: -0.4
+- image: "assets/9a65f47181aa20e90fe73e50c2f84443.jpg"
+  x: 703
+  y: 624
+  w: 280
+  rot: 0
 - image: "assets/fa9da5b31fad0de5e67e4c8632e1b97e.jpg"
-  x: 350
-  y: 806
+  x: 688
+  y: 1093
   w: 300
   rot: 0
-- image: "assets/174d80ba592890a25e763434760b12ec.jpg"
-  x: 219
-  y: 970
-  w: 403
-  rot: 0.1
+- image: "assets/1fabd51192efe850ba73686f909593f2.jpg"
+  x: 318
+  y: 1191
+  w: 300
+  rot: 2.3
+- image: "assets/a0290570518fd4b2ff287aaca77678b9.jpg"
+  x: 778
+  y: 1348
+  w: 208
+  rot: -1.9
+- image: "assets/9b472ad358fffa5d7102a04ccd7920b8.jpg"
+  x: 626
+  y: 1267
+  w: 349
+  rot: 1.4
+- image: "assets/a09d50f54c21fb69eb5e11f766a490c2.jpg"
+  x: 286
+  y: 1479
+  w: 300
+  rot: 1
+- image: "assets/464633e3b769a60b4dafed1e4b9c8b7c.jpg"
+  x: 548
+  y: 1501
+  w: 238
+  rot: 2
+- image: "assets/1aaa0678960db0c7db719b154f1c0c5b.jpg"
+  x: 10
+  y: 1807
+  w: 300
+  rot: 2.8
+- image: "assets/832c282371757f80b3edd96a1763573e.jpg"
+  x: 710
+  y: 1793
+  w: 300
+  rot: -1.6
+- image: "assets/c4f1f4bbaa141e87ece4a86a8a9fd4e8.png"
+  x: 311
+  y: 1881
+  w: 185
+  rot: 1.5
+- image: "assets/f5371c06dda580c9fef76fc73ec661da.jpg"
+  x: 573
+  y: 1812
+  w: 129
+  rot: 0.5
+- image: "assets/bca0911a1fcd7955e07159b1d1902128.png"
+  x: 501
+  y: 1948
+  w: 206
+  rot: -0.4
+- image: "assets/5c4e729449526afe2b0e1f378423e01f.jpg"
+  x: 10
+  y: 2104
+  w: 300
+  rot: -2.1
